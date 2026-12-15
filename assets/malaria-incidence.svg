@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510" font-family="Arial, sans-serif" font-size="18" fill="#17344b">
+<title>Estimated malaria incidence in eight East African countries, 2000 and 2024</title>
+<rect width="920" height="510" fill="#f6f9fb" rx="14"/>
+<text x="30" y="42" font-size="26" font-weight="bold">Malaria incidence fell in all eight countries from 2000 to 2024</text>
+<text x="30" y="74">Estimated annual new cases per 1,000 people at risk</text>
+<g font-weight="bold"><text x="30" y="117">Country</text><text x="160" y="117" fill="#007665">● 2024</text><text x="285" y="117" fill="#455a9e">● 2000</text><text x="682" y="117" text-anchor="end" fill="#455a9e">2000</text><text x="778" y="117" text-anchor="end" fill="#007665">2024</text><text x="890" y="117" text-anchor="end">Change</text></g>
+<g transform="translate(0 151)" >
+
+<text x="30" y="6">Burundi</text><path d="M437.11199999999997 0 H536.1824" stroke="#9cb4c4" stroke-width="4"/><circle cx="536.1824" r="7" fill="#455a9e"/><circle cx="437.11199999999997" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">427.48</text><text x="778" fill="#007665">314.90</text><text x="890">−26.34%</text></g></g>
+<g transform="translate(0 190)" >
+
+<text x="30" y="6">Uganda</text><path d="M392.5224 0 H584.8376000000001" stroke="#9cb4c4" stroke-width="4"/><circle cx="584.8376000000001" r="7" fill="#455a9e"/><circle cx="392.5224" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">482.77</text><text x="778" fill="#007665">264.23</text><text x="890">−45.27%</text></g></g>
+<g transform="translate(0 229)" >
+
+<text x="30" y="6">South Sudan</text><path d="M383.59040000000005 0 H463.2392" stroke="#9cb4c4" stroke-width="4"/><circle cx="463.2392" r="7" fill="#455a9e"/><circle cx="383.59040000000005" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">344.59</text><text x="778" fill="#007665">254.08</text><text x="890">−26.27%</text></g></g>
+<g transform="translate(0 268)" >
+
+<text x="30" y="6">Ethiopia</text><path d="M281.88 0 H326.47839999999997" stroke="#9cb4c4" stroke-width="4"/><circle cx="326.47839999999997" r="7" fill="#455a9e"/><circle cx="281.88" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">189.18</text><text x="778" fill="#007665">138.50</text><text x="890">−26.79%</text></g></g>
+<g transform="translate(0 307)" >
+
+<text x="30" y="6">Tanzania</text><path d="M280.3224 0 H454.4568" stroke="#9cb4c4" stroke-width="4"/><circle cx="454.4568" r="7" fill="#455a9e"/><circle cx="280.3224" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">334.61</text><text x="778" fill="#007665">136.73</text><text x="890">−59.14%</text></g></g>
+<g transform="translate(0 346)" >
+
+<text x="30" y="6">Rwanda</text><path d="M227.8832 0 H318.77840000000003" stroke="#9cb4c4" stroke-width="4"/><circle cx="318.77840000000003" r="7" fill="#455a9e"/><circle cx="227.8832" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">180.43</text><text x="778" fill="#007665">77.14</text><text x="890">−57.25%</text></g></g>
+<g transform="translate(0 385)" font-weight="bold">
+<rect x="14" y="-19" width="892" height="38" fill="#d9f1eb" rx="5"/>
+<text x="30" y="6">Kenya</text><path d="M225.2696 0 H353.8288" stroke="#9cb4c4" stroke-width="4"/><circle cx="353.8288" r="7" fill="#455a9e"/><circle cx="225.2696" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">220.26</text><text x="778" fill="#007665">74.17</text><text x="890">−66.33%</text></g></g>
+<g transform="translate(0 424)" >
+
+<text x="30" y="6">Somalia</text><path d="M206.8864 0 H277.172" stroke="#9cb4c4" stroke-width="4"/><circle cx="277.172" r="7" fill="#455a9e"/><circle cx="206.8864" r="7" fill="#007665"/>
+<g text-anchor="end" transform="translate(0 6)"><text x="682" fill="#455a9e">133.15</text><text x="778" fill="#007665">53.28</text><text x="890">−59.98%</text></g></g>
+<text x="160" y="458" text-anchor="middle" font-size="15">0</text><text x="248" y="458" text-anchor="middle" font-size="15">100</text><text x="336" y="458" text-anchor="middle" font-size="15">200</text><text x="424" y="458" text-anchor="middle" font-size="15">300</text><text x="512" y="458" text-anchor="middle" font-size="15">400</text><text x="600" y="458" text-anchor="middle" font-size="15">500</text>
+<text x="30" y="492" font-size="15">Source · WHO estimates from the East Africa Malaria Analytics validation report, 14 December 2026</text></svg>
