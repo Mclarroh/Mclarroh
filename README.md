@@ -5,22 +5,25 @@ Nairobi, Kenya · [LinkedIn](https://linkedin.com/in/larry-onyango-96a205129/)
 
 I help programme teams check the quality of their data, track outcomes and evaluate impact. My work spans public health, agriculture and development research. I have worked independently in data analysis since 2016 and hold a BSc in Agricultural Economics and Resource Management from Egerton University (2014).
 
-## Featured analytical portfolios
+## Featured projects
 
 | Project | Question explored |
 |---|---|
-| [1. DHIS2 MEAL Data Quality Analytics](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics) | Which child health records need a closer look? |
+| [1. Kenya Vegetable Markets Panel](https://github.com/Mclarroh/kenya-vegetable-panel) | How much does vegetable consumption change when the same households are followed over three rounds? |
 | [2. Kenya Development Impact Analytics](https://github.com/Mclarroh/kenya-development-impact-analytics) | How did household welfare change across programme and comparison groups? |
-| [3. East Africa Malaria Analytics](https://github.com/Mclarroh/east-africa-malaria-analytics) | How did malaria incidence change across eight countries? |
-| [4. AgriSurvey Analytics Pipeline](https://github.com/Mclarroh/AgriSurvey-Analytics-Pipeline) | How can survey teams turn raw farm records into maps and reports? |
+| [3. AgriSurvey Analytics Pipeline](https://github.com/Mclarroh/AgriSurvey-Analytics-Pipeline) | How can survey teams turn raw farm records into maps and reports? |
+| [4. DHIS2 MEAL Data Quality Analytics](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics) | Which child health records need a closer look? |
+| [5. East Africa Malaria Analytics](https://github.com/Mclarroh/east-africa-malaria-analytics) | How did malaria incidence change across eight countries? |
 
-### 1. DHIS2 MEAL Data Quality Analytics
+### 1. Kenya Vegetable Markets Panel
 
-In the Sierra Leone DHIS2 public demo, I reviewed two validation alerts for Ngelehun CHC and built a dashboard for vaccination and child nutrition. I also used Python to retrieve 15 aggregate vaccine observations through the DHIS2 API. The alerts flag records for review. Confirming an error would require checking the source registers.
+In this independent simulation, all 1,500 household interviews were completed in the final round, yet only **1,244 original households** returned. The other 256 interviews were replacements. Counting those interviews as returning households would hide attrition.
 
-[View repository](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics) · [Validation results](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/blob/main/evidence/01_DHIS2_Validation_Results.png) · [Recommended follow-up](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/blob/main/evidence/08_DHIS2_Data_Quality_Recommendations.png)
+I used Python and R to analyse 6,480 interviews across three rounds, covering households, 600 vendors and 60 market intermediaries. I linked returning respondents, checked for selective nonresponse and estimated paired changes with market-clustered bootstrap intervals. The Power BI pages show both the full interview sample and changes among matched respondents.
 
-![DHIS2 demo dashboard showing PCV doses, weight for age and data quality notes](https://raw.githubusercontent.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/main/evidence/07_DHIS2_MEAL_Dashboard.png)
+[View repository](https://github.com/Mclarroh/kenya-vegetable-panel) · [Power BI dashboards](https://github.com/Mclarroh/kenya-vegetable-panel#power-bi-dashboards) · [Analysis plan](https://github.com/Mclarroh/kenya-vegetable-panel/blob/main/docs/methods.md) · [Indicator matrix](https://github.com/Mclarroh/kenya-vegetable-panel/blob/main/outputs/indicators.csv)
+
+[![Power BI household dashboard showing 82.9% retention and a paired increase of 0.35 vegetable consumption days per week](https://raw.githubusercontent.com/Mclarroh/kenya-vegetable-panel/main/powerbi/screenshots/households.webp)](https://github.com/Mclarroh/kenya-vegetable-panel#households)
 
 ### 2. Kenya Development Impact Analytics
 
@@ -37,15 +40,7 @@ I simulated a climate-smart agriculture programme in Bungoma, Kitui, Nyeri and S
 
 </details>
 
-### 3. East Africa Malaria Analytics
-
-I analysed 200 country-year observations from WHO estimates covering 2000–2024. In Kenya, estimated annual malaria incidence fell from **220.26 to 74.17 cases per 1,000 people at risk**. The Streamlit dashboard lets readers compare countries on a Plotly map and explore annual trends and their uncertainty. These comparisons alone cannot establish what caused the changes.
-
-[View repository](https://github.com/Mclarroh/east-africa-malaria-analytics) · [Explore the interactive dashboard](https://east-africa-malaria-analytics.streamlit.app/) · [Data and model validation](https://github.com/Mclarroh/east-africa-malaria-analytics/blob/main/MALARIA_DATA_VALIDATION_REPORT.md)
-
-![Malaria incidence was lower in 2024 than in 2000 in all eight countries. Kenya recorded the largest percentage decline at 66.33%.](https://raw.githubusercontent.com/Mclarroh/Mclarroh/main/assets/malaria-incidence.svg)
-
-### 4. AgriSurvey Analytics Pipeline
+### 3. AgriSurvey Analytics Pipeline
 
 I built a Python workflow to validate agricultural survey responses, compare farm characteristics and generate Word reports. The Folium map shows 146 simulated survey locations in central Kenya. All records and coordinates are fictional.
 
@@ -72,6 +67,22 @@ I built a Python workflow to validate agricultural survey responses, compare far
 ![Farm size versus estimated income](https://raw.githubusercontent.com/Mclarroh/AgriSurvey-Analytics-Pipeline/main/outputs/05_size_vs_income.png)
 
 </details>
+
+### 4. DHIS2 MEAL Data Quality Analytics
+
+In the Sierra Leone DHIS2 public demo, I reviewed two validation alerts for Ngelehun CHC and built a dashboard for vaccination and child nutrition. I also used Python to retrieve 15 aggregate vaccine observations through the DHIS2 API. The alerts flag records for review. Confirming an error would require checking the source registers.
+
+[View repository](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics) · [Validation results](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/blob/main/evidence/01_DHIS2_Validation_Results.png) · [Recommended follow-up](https://github.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/blob/main/evidence/08_DHIS2_Data_Quality_Recommendations.png)
+
+![DHIS2 demo dashboard showing PCV doses, weight for age and data quality notes](https://raw.githubusercontent.com/Mclarroh/DHIS2-MEAL-Data-Quality-Analytics/main/evidence/07_DHIS2_MEAL_Dashboard.png)
+
+### 5. East Africa Malaria Analytics
+
+I analysed 200 country-year observations from WHO estimates covering 2000–2024. In Kenya, estimated annual malaria incidence fell from **220.26 to 74.17 cases per 1,000 people at risk**. The Streamlit dashboard lets readers compare countries on a Plotly map and explore annual trends and their uncertainty. These comparisons alone cannot establish what caused the changes.
+
+[View repository](https://github.com/Mclarroh/east-africa-malaria-analytics) · [Explore the interactive dashboard](https://east-africa-malaria-analytics.streamlit.app/) · [Data and model validation](https://github.com/Mclarroh/east-africa-malaria-analytics/blob/main/MALARIA_DATA_VALIDATION_REPORT.md)
+
+![Malaria incidence was lower in 2024 than in 2000 in all eight countries. Kenya recorded the largest percentage decline at 66.33%.](https://raw.githubusercontent.com/Mclarroh/Mclarroh/main/assets/malaria-incidence.svg)
 
 ---
 
